@@ -702,6 +702,11 @@ button:disabled, input:disabled { cursor: not-allowed; opacity: 0.5; }
 
 .album-card {
     display: grid;
+    /* Cap the card's single column at the card width (min 0). Without this,
+       a long no-wrap track title expands the column to its full text width,
+       which in turn stretches the square cover (width:100%) past the grid
+       column — inflating and shifting the last card of an incomplete row. */
+    grid-template-columns: minmax(0, 1fr);
     gap: 14px;
     cursor: pointer;
     transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
