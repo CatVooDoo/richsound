@@ -3907,6 +3907,7 @@ body.mplayer-open { overflow: hidden; }
 [data-theme="light"] .album-card__stats,
 [data-theme="light"] .track-card__artist,
 [data-theme="light"] .track-card__meta,
+[data-theme="light"] .pagination__info,
 [data-theme="light"] .mix-card__description { color: var(--muted); }
 
 /* Buttons */
