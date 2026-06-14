@@ -74,7 +74,7 @@ $brandMeta = $userRole;
         /* Rounded hero header (was a full-bleed banner before the page got
            the .dashboard shell). */
         .ap-hero {
-            display: flex; align-items: flex-end; gap: 28px;
+            display: flex; align-items: center; gap: 28px;
             position: relative; overflow: hidden;
             padding: 36px 36px 32px;
             border-radius: var(--radius-xl, 32px);
