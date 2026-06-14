@@ -418,7 +418,7 @@ $initialIndex = $initialTrack !== null ? ($trackIndexById[(int) ($initialTrack['
                                     <p class="track-card__artist"><a href="/authors/<?= $h((int)($track['author_id'] ?? 0)) ?>" onclick="event.stopPropagation()" style="color:inherit;text-decoration:none;"><?= $h($track['author_name'] ?? 'Неизвестный исполнитель') ?></a></p>
                                 </div>
                                 <div class="track-card__meta" onclick="event.stopPropagation()">
-                                    <button class="track-card__play" type="button"<?= $index === null ? ' disabled' : '' ?>>Слушать</button>
+                                    <button class="track-card__play<?= $index !== null ? ' js-play-track' : '' ?>" type="button"<?= $index !== null ? ' data-track-index="' . $h((string) $index) . '"' : ' disabled' ?>>Слушать</button>
                                     <span><?= $h($formatDuration($track['duration'] ?? 0)) ?></span>
                                     <span><?= $h((int) ($track['listens_count'] ?? 0)) ?> просл.</span>
                                     <?php if ($isAuthenticated): ?>
