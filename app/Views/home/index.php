@@ -210,7 +210,7 @@ $initialIndex = $initialTrack !== null ? ($trackIndexById[(int) ($initialTrack['
                             <path d="m18 18 .7 2 .7-2 1.6-.7-1.6-.6-.7-1.7-.7 1.7-1.7.6z"></path>
                         </svg>
                     </div>
-                    <h2 class="mix-card__title"><?= $h($playlist !== [] ? 'Доступно треков: ' . count($playlist) : 'Пустая библиотека') ?></h2>
+                    <h2 class="mix-card__title"><?= $h($playlist !== [] ? 'Доступно треков: ' . (int) ($totalTracks ?? count($playlist)) : 'Пустая библиотека') ?></h2>
                     <p class="mix-card__description">
                         <?php if ($playlist !== []): ?>
                             <?= $h('Популярных треков: ' . count($popularTracks) . '. Свежих релизов: ' . count($latestTracks) . '.') ?>
