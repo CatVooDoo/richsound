@@ -8,6 +8,10 @@ $old = is_array($old ?? null) ? $old : [];
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
+    <?php /* Force a full load when arriving here (incl. redirects from
+             protected pages): the dashboard's home.css + data-theme="light"
+             otherwise persist over a Turbo visit and break the auth theme. */ ?>
+    <meta name="turbo-visit-control" content="reload">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
