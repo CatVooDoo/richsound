@@ -1784,21 +1784,16 @@ button:disabled, input:disabled { cursor: not-allowed; opacity: 0.5; }
         letter-spacing: 0.01em;
     }
 
-    /* Active tab: accent colour + a small indicator bar at the top edge. */
+    /* Active tab: accent highlight only. Clear the desktop active chrome
+       (gradient bg / border / inset ring) so there's no box or borders. */
     .sidebar__nav .sidebar__link:hover { color: #fff; }
-    .sidebar__nav .sidebar__link--active { color: var(--accent); }
-    .sidebar__nav .sidebar__link--active .sidebar__text { font-weight: 700; }
-    .sidebar__nav .sidebar__link--active::before {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 50%;
-        transform: translateX(-50%);
-        width: 26px;
-        height: 3px;
-        border-radius: 0 0 3px 3px;
-        background: var(--accent);
+    .sidebar__nav .sidebar__link--active {
+        color: var(--accent);
+        background: none;
+        border: 0;
+        box-shadow: none;
     }
+    .sidebar__nav .sidebar__link--active .sidebar__text { font-weight: 700; }
 
     /* ── Mini player ───────────────────────────────────────────── */
     .dashboard__player {
