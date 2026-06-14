@@ -17,6 +17,10 @@ public/uploads/covers/*
 public/uploads/avatars/*
 !public/uploads/*/.gitkeep
 
+# Артефакты сидеров (учётные данные, состояние прогона)
+database/seeds/*credentials*.csv
+database/seeds/.seed_*
+
 # Логи
 *.log
 

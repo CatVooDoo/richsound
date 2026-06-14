@@ -95,10 +95,11 @@ final class PlayerController extends Controller
         $size = filesize($filePath);
         $ext  = strtolower(pathinfo($filePath, PATHINFO_EXTENSION));
         $mime = match ($ext) {
-            'mp3'  => 'audio/mpeg',
-            'wav'  => 'audio/wav',
-            'ogg'  => 'audio/ogg',
-            default => 'application/octet-stream',
+            'mp3'         => 'audio/mpeg',
+            'wav'         => 'audio/wav',
+            'ogg'         => 'audio/ogg',
+            'm4a', 'mp4', 'aac' => 'audio/mp4',
+            default       => 'application/octet-stream',
         };
 
         $start      = 0;
