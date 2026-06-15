@@ -3027,7 +3027,9 @@ button:disabled, input:disabled { cursor: not-allowed; opacity: 0.5; }
    ═══════════════════════════════════════════════════════════════ */
 
 .medialib {
-    max-width: 760px;
+    /* Fill the main column like the other pages — a 760px cap left the list
+       pinned to a narrow strip on the left with empty space on desktop. */
+    width: 100%;
     padding: 0 0 120px;
 }
 
